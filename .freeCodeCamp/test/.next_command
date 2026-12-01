@@ -46,3 +46,4 @@ RESPONSES=("Yes" "No" "Maybe" "Outlook good" "Don't count on it" "Ask again late
 help
 __vsc_prompt_cmd_original
 help function
+./fortune.sh
