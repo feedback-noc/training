@@ -51,3 +51,5 @@ help function
 read
 ./fortune.sh
 help
+__vsc_prompt_cmd_original
+help until
