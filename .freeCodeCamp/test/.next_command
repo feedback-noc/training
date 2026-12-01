@@ -49,3 +49,4 @@ help function
 ./fortune.sh
 ./fortune.sh
 read
+./fortune.sh
