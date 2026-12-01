@@ -50,3 +50,4 @@ help function
 ./fortune.sh
 read
 ./fortune.sh
+help
