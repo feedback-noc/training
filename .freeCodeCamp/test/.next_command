@@ -154,3 +154,13 @@ VAR=hello world
 VAR=hello world
 VAR="hello world"
 echo $VAR
+[[ -n $VAR ]]
+[[ $VAR == "hello wordl" ]]
+[[ $VAR == "hello wordl" ]]
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+[[ $VAR == "hello wordl" ]]
+[[ $VAR == "hello world" ]]
