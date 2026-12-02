@@ -143,3 +143,4 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 help [[ ? ]]
 [[ -n ? ]]
 [[ hello == hello ]]
+[[ hello == world ]]
