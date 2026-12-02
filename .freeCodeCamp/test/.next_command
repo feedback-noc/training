@@ -188,3 +188,6 @@ history -a
 type bash
 echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
 history -a
+type psql
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
